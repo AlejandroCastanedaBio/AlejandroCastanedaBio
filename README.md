@@ -52,7 +52,7 @@ Plataforma web que mide el Río Tijuana con datos trazables: 10 sitios, 21 pará
 ## Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,supabase,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,html,supabase,git,github,vscode" />
 </p>
 
 <br>
