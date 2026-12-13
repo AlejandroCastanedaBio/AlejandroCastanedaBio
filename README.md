@@ -1,16 +1,13 @@
 # AlejandroCastaneda
 <div align="center">
-  <h1>Hola, soy Alejo 👋</h1>
+  <h1>Hola, soy Alejandro 👋</h1>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:22c55e&height=200&section=header&text=Bioingeniería%20%2B%20Código&fontSize=40&fontColor=ffffff&desc=Ingeniero%20Bioquímico%20aprendiendo%20software&descAlignY=65" width="100%"/>
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/TU_USUARIO)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@TU_CANAL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USUARIO)
-![GitHub followers](https://img.shields.io/github/followers/TU_USUARIO?style=social)
+
 
 </div>
 
