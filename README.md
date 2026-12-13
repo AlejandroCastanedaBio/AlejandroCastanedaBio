@@ -36,17 +36,17 @@ App educativa para aprender biorreactores, balances de materia y energía y fen�
 </p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center">💧 Water Digital Twin</h3>
+<h3 align="center">💧 Tijuana River Index</h3>
 <p align="center">
-Plataforma en la nube para tratamiento de aguas: modelos fisicoquímicos, datos operativos y machine learning. (En exploración)
+Plataforma web que mide el Río Tijuana con datos trazables: 10 sitios, 21 parámetros y 340 mediciones, con mapa, perfiles por sitio y vista de laboratorio bioquímico. Hecha con Leonardo Calderón y datos de la Iniciativa Río Tijuana.
 </p>
 <p align="center">
-<a href="https://github.com/TU_USUARIO/water-digital-twin"><img src="https://img.shields.io/badge/CÓDIGO-22c55e?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://talweg-rio-tijuana.vercel.app/"><img src="https://img.shields.io/badge/VER%20PROYECTO-22c55e?style=for-the-badge&logo=vercel&logoColor=white"></a>
 </p>
 </td>
 </tr>
 </table>
-
+ 
 <br>
 
 ## Tecnologías
