@@ -17,7 +17,6 @@
 - 🔬 Hice investigación en **UC San Diego** (laboratorio de Adrián Jinich)
 - 💧 Me apasiona el **tratamiento de agua** y la biotecnología
 - 🐍 Aprendiendo **Python** y desarrollo de software para aplicarlo a la ciencia
-- 🎥 Hago divulgación científica en YouTube e Instagram
 - 🌱 Ahora mismo estoy construyendo **BioIng Lab**
 
 <br>
