@@ -31,7 +31,7 @@
 App educativa para aprender biorreactores, balances de materia y energía y fenómenos de transporte, pensada para estudiantes de Ingeniería Bioquímica.
 </p>
 <p align="center">
-<a href="https://github.com/TU_USUARIO/bioing-lab"><img src="https://img.shields.io/badge/CÓDIGO-0f766e?style=for-the-badge&logo=github&logoColor=white"></a>
+<img src="https://img.shields.io/badge/🚧%20EN%20DESARROLLO-0f766e?style=for-the-badge">
 </p>
 </td>
 <td width="50%" valign="top">
@@ -55,12 +55,3 @@ Plataforma web que mide el Río Tijuana con datos trazables: 10 sitios, 21 pará
 </p>
 
 <br>
-
-## Estadísticas
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&locale=es" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,100:0f766e&height=100&section=footer" width="100%"/>
